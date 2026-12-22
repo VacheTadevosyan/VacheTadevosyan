@@ -1,32 +1,29 @@
-# Hi there! I'm Vache 👋
+# Hi there! I'm Vachagan 👋
 
 ### 🚀 Flutter Developer · iOS & Android
 📍 Gyumri, Armenia · Open to remote & relocation
 
-Flutter developer with ~1 year of commercial experience. **Sole mobile developer** on HR-Space, a production HR platform with 40+ feature modules that I **published on Google Play**, and solo developer of a full API-layer rewrite for an e-commerce app. Comfortable with **Clean Architecture + BLoC**, REST integration, code generation and automated testing, focused on smooth, fast UX. IT student at NPUA.
+Flutter developer with 3+ years of commercial experience. **Sole mobile developer** of HR-Space, a production HR platform with 40+ feature modules, which I took from an inherited codebase to **published releases on Google Play and the App Store**. I work across the whole app: **Clean Architecture + BLoC**, REST and SSE integration, deep linking, native iOS widgets (WidgetKit) and 290+ automated test files.
 
 ---
 
 ### 💼 Experience
 
-**Flutter Developer** — IT Space LLC · *HR-Space mobile app* &nbsp;|&nbsp; *Nov 2025 – Present*
-<br><sub>Flutter, Dart, BLoC, Freezed, GetIt/Injectable, Dio + Retrofit, AutoRoute, Firebase (FCM, Analytics), fl_chart</sub>
+**Flutter Developer** — IT Space LLC · *HR-Space mobile app*
 
-* Sole Flutter developer of an all-in-one HR app (staff, time off, goals, timesheets, calendar, recruiting, documents, reports). Took over an existing codebase and reworked almost every module, authoring **~85% of the year's commits**.
-* **Published and maintain the app on Google Play**: release builds, signing and versioning; added native **home-screen widgets**.
-* Built **kanban boards** with drag-and-drop, plus Timeline (Gantt-style), Backlog and List views, using optimistic updates with safe rollback.
-* Implemented **push-notification deep linking**: each notification opens its exact item, navigating nested screens and scrolling to and highlighting the card.
-* Delivered a **Reports** module: KPI, chart and table cards, CSV/PDF export, saved and scheduled reports, and a report builder with live preview.
-* Built a service-desk module, Forms, Team Calendar, Documents (rich-text editor) and File Space (S3 upload and preview).
-* Added a **cache-first data layer** so revisited screens open instantly without loading spinners, and role-based UI gating driven by backend permissions.
-* Extended the in-house **UI kit package** (searchable pickers, tabs, empty states, colour picker) and localized the app in English and Armenian.
-* Wrote **130+ unit and widget test files** covering BLoCs, repositories, models and helpers.
+* Sole Flutter developer of an all-in-one HR app: staff, time off, goals, timesheets, calendar, recruiting, training, documents, File Space (S3), service desk, forms and reports. Took over an existing codebase and reworked nearly every module, authoring **~1,800 commits (about 75% of all changes)**.
+* **Publish and maintain the app on Google Play and the App Store**: release builds, signing and versioning. Built an interactive **iOS home-screen widget** (WidgetKit, App Intents) and fixed speech-recognition locale fallback in a native iOS plugin.
+* Built the in-app **AI assistant**: streaming chat over Server-Sent Events, push-to-talk voice input and read-aloud, and proposed actions that run only after the user confirms them.
+* Implemented **push-notification deep linking**: every notification opens its exact item, navigating nested screens and scrolling to and highlighting the card. Public booking and form pages open natively from web links (Android App Links, iOS Universal Links).
+* Built **kanban boards** with drag-and-drop plus Timeline (Gantt-style), Backlog and List views, using optimistic updates whose rollback stays correct under concurrent changes.
+* Delivered **Reports**: KPI, chart and table cards, CSV/PDF export, saved and scheduled reports, and a builder with live preview.
+* Added a **cache-first data layer** so revisited screens open instantly with no loading spinner, and role-based UI gating driven by backend permissions.
+* Wrote **290+ unit and widget test files** (BLoCs, repositories, models, helpers); extended the in-house UI kit; localized the app in English and Armenian.
 
-**Flutter Developer (contract)** — nout.am · *e-commerce mobile app* &nbsp;|&nbsp; *Jul 2026 – Sep 2026*
-<br><sub>Flutter, BLoC, Freezed, Dio + Retrofit, AutoRoute, Magento-style REST API</sub>
+**Flutter Developer (part-time contract)** — nout.am · *e-commerce mobile app*
 
-* Worked solo to **rebuild the app's entire backend integration from scratch**: new typed API clients, code-generated models and a repository layer.
-* Connected catalog, search, cart, checkout and shipping, authentication and account flows. The app is available in Armenian, English and Russian.
+* **Rebuilt the entire backend integration solo**, in parallel with HR-Space: typed API clients, code-generated models and a repository layer.
+* Connected catalog, search, cart, checkout, shipping, authentication and account flows (Armenian, English, Russian).
 
 ---
 
@@ -39,30 +36,30 @@ Movie catalogue built on the TMDB API with popular titles, search, details, favo
 
 ### 🛠 Tech Stack
 
-* **Mobile:** Flutter, Dart, Android & iOS builds, Google Play publishing
-* **Architecture:** Clean Architecture, BLoC, repository pattern, dependency injection (GetIt + Injectable), caching, pagination, optimistic UI
-* **Libraries:** Freezed, json_serializable, build_runner, Dio, Retrofit, AutoRoute, fl_chart
-* **Integrations:** REST APIs (Swagger / OpenAPI), Firebase Cloud Messaging & Analytics, deep linking, biometric auth, S3 uploads
-* **Testing:** Unit and widget tests (flutter_test)
-* **Tools:** Git / GitHub, Figma, AI-assisted development (Claude Code)
+* **Mobile:** Flutter, Dart, Java (studying), Google Play & App Store releases
+* **Architecture:** Clean Architecture, BLoC, repository pattern, DI (GetIt + Injectable), cache-first data, pagination, optimistic UI
+* **Libraries:** flutter_bloc, GetIt, Injectable, Freezed, json_serializable, build_runner, Dio, Retrofit, AutoRoute, shared_preferences, flutter_secure_storage, flutter_cache_manager, fl_chart
+* **Integrations:** REST (Swagger / OpenAPI), Server-Sent Events, Firebase FCM & Analytics, deep links & App Links, speech-to-text & TTS, biometric auth, S3 uploads
+* **Testing & tools:** Unit & widget tests, Git / GitHub (PR workflow), Figma, AI-assisted development (Claude Code)
+* **Soft skills:** Ownership, problem solving, reliability, fast learner, initiative, teamwork
 
 ---
 
 ### 🎓 Education & Certificates
 
-* **National Polytechnic University of Armenia (NPUA)**, Gyumri branch — Faculty of Information Technologies · student
+* **National Polytechnic University of Armenia (NPUA)**, Gyumri branch — Faculty of Information Technologies · 2026
 * **Java, Dart/Flutter — 4-month course** — Information Technologies Center · Oct 2025
 
 ### 🌐 Languages
 
-Armenian: Native · Russian: Intermediate (B1–B2) · English: Elementary (A2), actively improving
+Armenian: Native · Russian: Intermediate (B1–B2) · English: Intermediate (B1)
 
 ---
 
 ### 📫 Connect with me:
 
 <p align="left">
-  <a href="mailto:tadvch@gmail.com">
+  <a href="mailto:x0093917@gmail.com">
     <img src="https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" />
   </a>
   <a href="https://www.linkedin.com/in/vachagan-tadevosyan-36b6682b5/" target="_blank">
